@@ -2,7 +2,7 @@
 <package>
   <metadata>
     <id>QuickLook.LAVFilters</id>
-    <version>0.81.0</version>
+    <version>0.83.0</version>
     <authors>Nevcairiel</authors>
     <owners>QL-Win</owners>
     <icon>app.png</icon>
@@ -20,29 +20,29 @@
     <file src="..\README.md" target="README.md" />
     <file src="..\COPYING" target="COPYING" />
     <file src="LAVFilters.targets" target="build\QuickLook.LAVFilters.targets" />
-    <file src="..\lib\LAVFilters-x64\avcodec-lav-62.dll" target="build\LAVFilters-x64\avcodec-lav-62.dll" />
-    <file src="..\lib\LAVFilters-x64\avfilter-lav-11.dll" target="build\LAVFilters-x64\avfilter-lav-11.dll" />
-    <file src="..\lib\LAVFilters-x64\avformat-lav-62.dll" target="build\LAVFilters-x64\avformat-lav-62.dll" />
-    <file src="..\lib\LAVFilters-x64\avutil-lav-60.dll" target="build\LAVFilters-x64\avutil-lav-60.dll" />
+    <file src="..\lib\LAVFilters-x64\avcodec-lav-63.dll" target="build\LAVFilters-x64\avcodec-lav-63.dll" />
+    <file src="..\lib\LAVFilters-x64\avfilter-lav-12.dll" target="build\LAVFilters-x64\avfilter-lav-12.dll" />
+    <file src="..\lib\LAVFilters-x64\avformat-lav-63.dll" target="build\LAVFilters-x64\avformat-lav-63.dll" />
+    <file src="..\lib\LAVFilters-x64\avutil-lav-61.dll" target="build\LAVFilters-x64\avutil-lav-61.dll" />
     <file src="..\lib\LAVFilters-x64\IntelQuickSyncDecoder.dll" target="build\LAVFilters-x64\IntelQuickSyncDecoder.dll" />
     <file src="..\lib\LAVFilters-x64\LAVAudio.ax" target="build\LAVFilters-x64\LAVAudio.ax" />
     <file src="..\lib\LAVFilters-x64\LAVFilters.Dependencies.manifest" target="build\LAVFilters-x64\LAVFilters.Dependencies.manifest" />
     <file src="..\lib\LAVFilters-x64\LAVSplitter.ax" target="build\LAVFilters-x64\LAVSplitter.ax" />
     <file src="..\lib\LAVFilters-x64\LAVVideo.ax" target="build\LAVFilters-x64\LAVVideo.ax" />
     <file src="..\lib\LAVFilters-x64\libbluray.dll" target="build\LAVFilters-x64\libbluray.dll" />
-    <file src="..\lib\LAVFilters-x64\swresample-lav-6.dll" target="build\LAVFilters-x64\swresample-lav-6.dll" />
-    <file src="..\lib\LAVFilters-x64\swscale-lav-9.dll" target="build\LAVFilters-x64\swscale-lav-9.dll" />
-    <file src="..\lib\LAVFilters-x86\avcodec-lav-62.dll" target="build\LAVFilters-x86\avcodec-lav-62.dll" />
-    <file src="..\lib\LAVFilters-x86\avfilter-lav-11.dll" target="build\LAVFilters-x86\avfilter-lav-11.dll" />
-    <file src="..\lib\LAVFilters-x86\avformat-lav-62.dll" target="build\LAVFilters-x86\avformat-lav-62.dll" />
-    <file src="..\lib\LAVFilters-x86\avutil-lav-60.dll" target="build\LAVFilters-x86\avutil-lav-60.dll" />
+    <file src="..\lib\LAVFilters-x64\swresample-lav-7.dll" target="build\LAVFilters-x64\swresample-lav-7.dll" />
+    <file src="..\lib\LAVFilters-x64\swscale-lav-10.dll" target="build\LAVFilters-x64\swscale-lav-10.dll" />
+    <file src="..\lib\LAVFilters-x86\avcodec-lav-63.dll" target="build\LAVFilters-x86\avcodec-lav-63.dll" />
+    <file src="..\lib\LAVFilters-x86\avfilter-lav-12.dll" target="build\LAVFilters-x86\avfilter-lav-12.dll" />
+    <file src="..\lib\LAVFilters-x86\avformat-lav-63.dll" target="build\LAVFilters-x86\avformat-lav-63.dll" />
+    <file src="..\lib\LAVFilters-x86\avutil-lav-61.dll" target="build\LAVFilters-x86\avutil-lav-61.dll" />
     <file src="..\lib\LAVFilters-x86\IntelQuickSyncDecoder.dll" target="build\LAVFilters-x86\IntelQuickSyncDecoder.dll" />
     <file src="..\lib\LAVFilters-x86\LAVAudio.ax" target="build\LAVFilters-x86\LAVAudio.ax" />
     <file src="..\lib\LAVFilters-x86\LAVFilters.Dependencies.manifest" target="build\LAVFilters-x86\LAVFilters.Dependencies.manifest" />
     <file src="..\lib\LAVFilters-x86\LAVSplitter.ax" target="build\LAVFilters-x86\LAVSplitter.ax" />
     <file src="..\lib\LAVFilters-x86\LAVVideo.ax" target="build\LAVFilters-x86\LAVVideo.ax" />
     <file src="..\lib\LAVFilters-x86\libbluray.dll" target="build\LAVFilters-x86\libbluray.dll" />
-    <file src="..\lib\LAVFilters-x86\swresample-lav-6.dll" target="build\LAVFilters-x86\swresample-lav-6.dll" />
-    <file src="..\lib\LAVFilters-x86\swscale-lav-9.dll" target="build\LAVFilters-x86\swscale-lav-9.dll" />
+    <file src="..\lib\LAVFilters-x86\swresample-lav-7.dll" target="build\LAVFilters-x86\swresample-lav-7.dll" />
+    <file src="..\lib\LAVFilters-x86\swscale-lav-10.dll" target="build\LAVFilters-x86\swscale-lav-10.dll" />
   </files> 
 </package>
