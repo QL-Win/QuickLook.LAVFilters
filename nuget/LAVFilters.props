@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <LAVFiltersX64Dir>$(MSBuildThisFileDirectory)LAVFilters-x64\</LAVFiltersX64Dir>
+    <LAVFiltersX86Dir>$(MSBuildThisFileDirectory)LAVFilters-x86\</LAVFiltersX86Dir>
+  </PropertyGroup>
+</Project>

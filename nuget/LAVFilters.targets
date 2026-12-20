@@ -1,4 +1,27 @@
-<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <ItemGroup>
+<Project>
+  <ItemGroup Condition="'$(LAVFiltersExposePackagePaths)' == 'true'">
+    <CompilerVisibleProperty Include="LAVFiltersX64Dir" />
+    <CompilerVisibleProperty Include="LAVFiltersX86Dir" />
   </ItemGroup>
+
+  <ItemGroup>
+    <_LAVFiltersArchitecture Include="@(PackageReference->WithMetadataValue('Identity', 'QuickLook.LAVFilters')->Metadata('LAVFiltersArchitecture'))" />
+    <_LAVFiltersFile Include="$(LAVFiltersX64Dir)*" Condition="'@(_LAVFiltersArchitecture)' == 'x64' Or '@(_LAVFiltersArchitecture)' == 'both'">
+      <Link>LAVFilters-x64\%(Filename)%(Extension)</Link>
+    </_LAVFiltersFile>
+    <_LAVFiltersFile Include="$(LAVFiltersX86Dir)*" Condition="'@(_LAVFiltersArchitecture)' == 'x86' Or '@(_LAVFiltersArchitecture)' == 'both'">
+      <Link>LAVFilters-x86\%(Filename)%(Extension)</Link>
+    </_LAVFiltersFile>
+    <Content Include="@(_LAVFiltersFile)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <Pack>false</Pack>
+    </Content>
+  </ItemGroup>
+
+  <Target Name="ValidateLAVFiltersArchitecture" BeforeTargets="PrepareForBuild"
+          Condition="'@(_LAVFiltersArchitecture)' != '' And '@(_LAVFiltersArchitecture)' != 'x64' And '@(_LAVFiltersArchitecture)' != 'x86' And '@(_LAVFiltersArchitecture)' != 'both'">
+    <Error Text="Invalid LAVFiltersArchitecture '@(_LAVFiltersArchitecture)'. Use x64, x86 or both." />
+  </Target>
 </Project>

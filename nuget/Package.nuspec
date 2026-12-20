@@ -19,6 +19,8 @@
     <file src=".\app.png" target="" />
     <file src="..\README.md" target="README.md" />
     <file src="..\COPYING" target="COPYING" />
+    <file src="..\generator\bin\Release\netstandard2.0\QuickLook.LAVFilters.Generator.dll" target="analyzers\dotnet\cs" />
+    <file src="LAVFilters.props" target="build\QuickLook.LAVFilters.props" />
     <file src="LAVFilters.targets" target="build\QuickLook.LAVFilters.targets" />
     <file src="..\lib\LAVFilters-x64\avcodec-lav-63.dll" target="build\LAVFilters-x64\avcodec-lav-63.dll" />
     <file src="..\lib\LAVFilters-x64\avfilter-lav-12.dll" target="build\LAVFilters-x64\avfilter-lav-12.dll" />
