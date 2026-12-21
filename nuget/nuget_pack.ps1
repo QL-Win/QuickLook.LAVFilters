@@ -1,8 +1,4 @@
 $ErrorActionPreference = 'Stop'
-Set-Location $PSScriptRoot
-
-dotnet build ..\generator\QuickLook.LAVFilters.Generator.csproj -c Release
-if ($LASTEXITCODE) { throw 'Source generator build failed' }
 
 # Auto-generate <files> section
 $nuspecPath = Join-Path $PSScriptRoot 'Package.nuspec'
@@ -47,6 +43,7 @@ $newNuspec = [System.Text.RegularExpressions.Regex]::Replace(
 
 [System.IO.File]::WriteAllText($nuspecPath, $newNuspec)
 
-# Build nuget pack
-& .\nuget pack Package.nuspec -OutputDirectory .
+# Build the generator and pack the native files using the repository's nuspec.
+dotnet pack "$PSScriptRoot\..\generator\QuickLook.LAVFilters.Generator.csproj" -c Release `
+    "-p:NuspecFile=$nuspecPath" "-p:NuspecBasePath=$PSScriptRoot" --output $PSScriptRoot
 if ($LASTEXITCODE) { throw 'NuGet pack failed' }
